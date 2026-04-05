@@ -1,0 +1,1 @@
+- https://www.coursera.org/learn/packt-sql-for-beginners-2tymb
